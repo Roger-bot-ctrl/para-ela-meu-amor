@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Mensagem</title>
+<style>
+body {
+    background-color: black;
+    color: #00ff9d;
+    font-family: monospace;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    text-align: center;
+}
+pre {
+    font-size: 20px;
+}
+</style>
+</head>
+<body>
+<pre>
+bool saudade = true;
+bool respeito = true;
+
+if (saudade && respeito) {
+    tentar_de_novo = talvez;
+}
+
+while (coração_batendo) {
+    desejar_o_bem(pra_você);
+}
+</pre>
+</body>
+</html>
